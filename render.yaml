@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: biozone
+    runtime: node
+    plan: free
+    buildCommand: echo ok
+    startCommand: node server.js
+    healthCheckPath: /healthz
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: ADMIN_IDS
+        sync: false
+      - key: STORAGE_CHAT_ID
+        sync: false
+      - key: BOT_USERNAME
+        value: biozonetm_bot
